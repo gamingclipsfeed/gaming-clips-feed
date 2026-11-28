@@ -1,0 +1,42 @@
+[20:37:32] ===== daily run =====
+[20:37:33]   twitch 'Grand Theft Auto VI': 100 clip(s)
+[20:37:33]   twitch GTA 6: 2 usable, rejected {'title': 97, 'lang': 1}
+[20:37:33]   twitch 'Madden NFL 26': 100 clip(s)
+[20:37:34]   twitch 'Madden NFL 25': 95 clip(s)
+[20:37:34]   twitch Madden: 0 usable, rejected {'views': 177, 'title': 9, 'height': 8, 'lang': 1}
+[20:37:34]   twitch 'NBA 2K26': 100 clip(s)
+[20:37:35]   twitch 'NBA 2K25': 97 clip(s)
+[20:37:35]   twitch NBA 2K: 0 usable, rejected {'title': 9, 'views': 162, 'lang': 22, 'height': 4}
+[20:37:35]   twitch 'EA Sports FC 26': 99 clip(s)
+[20:37:35]   twitch 'EA Sports FC 25': 96 clip(s)
+[20:37:35]   twitch EA FC: 0 usable, rejected {'lang': 82, 'views': 78, 'height': 24, 'title': 11}
+[20:37:36]   twitch 'Halo Infinite': 97 clip(s)
+[20:37:36]   twitch Halo: 3 usable, rejected {}
+[20:37:36]   twitch 'Assassin's Creed Shadows': 80 clip(s)
+[20:37:36]   twitch Assassin's Creed: 0 usable, rejected {'views': 46, 'lang': 31, 'title': 3}
+[20:37:37]   twitch 'Grand Theft Auto V': 97 clip(s)
+[20:37:37]   twitch GTA 5: 0 usable, rejected {'title': 97}
+[20:37:37]   twitch 'Forza Horizon 6': 97 clip(s)
+[20:37:37]   twitch 'Forza Horizon 5': 97 clip(s)
+[20:37:37]   twitch Forza: 3 usable, rejected {'lang': 12}
+[20:37:38]   twitch 'Call of Duty: Black Ops 7': 100 clip(s)
+[20:37:38]   twitch 'Call of Duty: Black Ops 6': 99 clip(s)
+[20:37:38]   twitch 'Call of Duty: Warzone': 100 clip(s)
+[20:37:38]   twitch Call of Duty: 3 usable, rejected {}
+[20:37:38] Priority push: GTA 6 -> 2 candidate(s) queued first
+[20:37:38] Found 11 candidate moment(s) in 3 game(s); target 5 clip(s).
+[20:37:38] • GTA 6 — drupy876 @ 0s (twitch top clip)
+[20:37:51]   🚫 skipped: not enough gameplay on screen (motion 0.39) - menu/facecam/talking
+[20:37:51] • GTA 6 — CohhCarnage @ 0s (twitch top clip)
+[20:38:06]   🚫 skipped: not enough gameplay on screen (motion 0.46) - menu/facecam/talking
+[20:38:06] • Halo — SSTK2_ @ 0s (twitch top clip)
+[20:38:52]   ✅ made 2026-11-29_01_Halo.mp4 — Nobody expected this in Halo 😂
+[20:38:52] • Forza — AR12Gaming @ 0s (twitch top clip)
+[20:39:35]   ✅ made 2026-11-29_02_Forza.mp4 — The craziest Forza clip today 🔥
+[20:39:35] • Call of Duty — Aydan @ 0s (twitch top clip)
+[20:40:34]   ✅ made 2026-11-29_03_Call-of-Duty.mp4 — Nobody expected this in Call of Duty 😂
+[20:40:34] • Halo — LVTHalo @ 0s (twitch top clip)
+[20:41:19]   ✅ made 2026-11-29_04_Halo.mp4 — Wait for it… Halo 💀
+[20:41:19] • Forza — AR12Gaming @ 0s (twitch top clip)
+[20:42:11]   ✅ made 2026-11-29_05_Forza.mp4 — The craziest Forza clip today 🔥
+[20:42:11] Made 5 new clip(s). 7 waiting to post.
