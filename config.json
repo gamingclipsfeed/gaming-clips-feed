@@ -258,6 +258,30 @@
       "_paused_note": "archive.org footage was low quality/not real modern gameplay (Nov 24 2026). Kept only as a disabled fallback."
     },
     {
+      "game": "Fortnite",
+      "creator": "",
+      "hashtags": [
+        "#fortnite",
+        "#fortniteclips",
+        "#fortnitebr",
+        "#epicgames"
+      ],
+      "credit_line": "🎥 Clip from {uploader} on Twitch",
+      "provider": "twitch",
+      "twitch_games": [
+        "Fortnite"
+      ],
+      "exclude_title_words": [
+        "sub goal",
+        "subathon",
+        "giveaway",
+        "v-bucks",
+        "vbucks",
+        "free skin",
+        "creative map code"
+      ]
+    },
+    {
       "game": "Call of Duty",
       "creator": "",
       "hashtags": [
