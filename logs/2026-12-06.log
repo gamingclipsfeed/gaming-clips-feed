@@ -1,0 +1,48 @@
+[20:42:37] ===== daily run =====
+[20:42:37]   twitch 'Grand Theft Auto VI': 100 clip(s)
+[20:42:37]   twitch GTA 6: 8 usable, rejected {'title': 91, 'lang': 1}
+[20:42:38]   twitch 'NBA 2K26': 99 clip(s)
+[20:42:38]   twitch 'NBA 2K25': 64 clip(s)
+[20:42:38]   twitch NBA 2K: 0 usable, rejected {'views': 132, 'lang': 28, 'title': 2, 'height': 1}
+[20:42:39]   twitch 'Halo Infinite': 87 clip(s)
+[20:42:39]   twitch Halo: 3 usable, rejected {}
+[20:42:39]   twitch 'Assassin's Creed Shadows': 71 clip(s)
+[20:42:39]   twitch Assassin's Creed: 0 usable, rejected {'lang': 23, 'views': 34, 'height': 1, 'title': 12}
+[20:42:40]   twitch 'EA Sports FC 26': 100 clip(s)
+[20:42:40]   twitch 'EA Sports FC 25': 87 clip(s)
+[20:42:40]   twitch EA FC: 1 usable, rejected {'lang': 82, 'views': 79, 'height': 23, 'title': 2}
+[20:42:40]   twitch 'Madden NFL 26': 99 clip(s)
+[20:42:41]   twitch 'Madden NFL 25': 82 clip(s)
+[20:42:41]   twitch Madden: 0 usable, rejected {'views': 155, 'height': 15, 'title': 5, 'lang': 6}
+[20:42:41]   twitch 'Grand Theft Auto V': 96 clip(s)
+[20:42:41]   twitch GTA 5: 1 usable, rejected {'title': 95}
+[20:42:42]   twitch 'Forza Horizon 6': 99 clip(s)
+[20:42:42]   twitch 'Forza Horizon 5': 98 clip(s)
+[20:42:42]   twitch Forza: 3 usable, rejected {'lang': 1}
+[20:42:42] Priority push: GTA 6 -> 5 candidate(s) queued first
+[20:42:42] Found 16 candidate moment(s) in 4 game(s); target 5 clip(s).
+[20:42:42] • GTA 6 — DizzyKitten @ 0s (twitch top clip)
+[20:42:57]   🚫 skipped: not enough gameplay on screen (motion 0.13) - menu/facecam/talking
+[20:42:57] • GTA 6 — moistcr1tikal @ 0s (twitch top clip)
+[20:43:19]   🚫 skipped: not enough gameplay on screen (motion 0.10) - menu/facecam/talking
+[20:43:19] • GTA 6 — Acie @ 0s (twitch top clip)
+[20:43:41]   🚫 skipped: not enough gameplay on screen (motion 0.80) - menu/facecam/talking
+[20:43:41] • GTA 6 — QuarterJade @ 0s (twitch top clip)
+[20:43:53]   🚫 skipped: not enough gameplay on screen (motion 0.13) - menu/facecam/talking
+[20:43:53] • GTA 6 — Swagg @ 0s (twitch top clip)
+[20:44:12]   🚫 skipped: not enough gameplay on screen (motion 0.53) - menu/facecam/talking
+[20:44:12] • Halo — TheBurntPeanut @ 0s (twitch top clip)
+[20:45:16]   ✅ made 2026-12-06_01_Halo.mp4 — I got my three seconds! 😳
+[20:45:16] • EA FC — Buzzle18 @ 0s (twitch top clip)
+[20:45:21]   🚫 skipped: not enough gameplay on screen (motion 0.02) - menu/facecam/talking
+[20:45:21] • GTA 5 — walnutcast @ 0s (twitch top clip)
+[20:46:24]   ✅ made 2026-12-06_02_GTA-5.mp4 — This GTA 5 moment is insane 🤯
+[20:46:24] • Forza — nekonevtuber @ 0s (twitch top clip)
+[20:48:26]   ✅ made 2026-12-06_03_Forza.mp4 — This Forza moment is insane 🤯
+[20:48:26] • Halo — TheBurntPeanut @ 0s (twitch top clip)
+[20:48:36]   🚫 skipped: not enough gameplay on screen (motion 0.05) - menu/facecam/talking
+[20:48:36] • Forza — giron228 @ 0s (twitch top clip)
+[20:49:27]   ✅ made 2026-12-06_04_Forza.mp4 — Nobody expected this in Forza 😂
+[20:49:27] • Halo — JohnSenn @ 0s (twitch top clip)
+[20:50:34]   ✅ made 2026-12-06_05_Halo.mp4 — I can do that ass off! 😳
+[20:50:34] Made 5 new clip(s). 12 waiting to post.
