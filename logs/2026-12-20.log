@@ -1,0 +1,39 @@
+[20:25:34] ===== daily run =====
+[20:25:35]   twitch 'Halo Infinite': 99 clip(s)
+[20:25:35]   twitch Halo: 3 usable, rejected {}
+[20:25:35]   twitch 'EA Sports FC 26': 99 clip(s)
+[20:25:36]   twitch 'EA Sports FC 25': 92 clip(s)
+[20:25:36]   twitch EA FC: 3 usable, rejected {}
+[20:25:36]   twitch 'Forza Horizon 6': 100 clip(s)
+[20:25:37]   twitch 'Forza Horizon 5': 100 clip(s)
+[20:25:37]   twitch Forza: 3 usable, rejected {'lang': 2, 'title': 2, 'short': 1}
+[20:25:37]   twitch 'Grand Theft Auto V': 99 clip(s)
+[20:25:37]   twitch GTA 5: 0 usable, rejected {'title': 99}
+[20:25:37]   twitch 'Assassin's Creed Shadows': 54 clip(s)
+[20:25:37]   twitch Assassin's Creed: 0 usable, rejected {'lang': 11, 'views': 27, 'title': 16}
+[20:25:38]   twitch 'Madden NFL 26': 100 clip(s)
+[20:25:38]   twitch 'Madden NFL 25': 99 clip(s)
+[20:25:38]   twitch Madden: 1 usable, rejected {'views': 169, 'lang': 1, 'height': 25, 'title': 3}
+[20:25:39]   twitch 'NBA 2K26': 97 clip(s)
+[20:25:39]   twitch 'NBA 2K25': 68 clip(s)
+[20:25:39]   twitch NBA 2K: 2 usable, rejected {'short': 1, 'views': 107, 'lang': 25, 'height': 14, 'title': 16}
+[20:25:40]   twitch 'Call of Duty: Black Ops 7': 100 clip(s)
+[20:25:40]   twitch 'Call of Duty: Black Ops 6': 100 clip(s)
+[20:25:41]   twitch 'Call of Duty: Warzone': 100 clip(s)
+[20:25:41]   twitch Call of Duty: 3 usable, rejected {'lang': 3, 'short': 1}
+[20:25:41] Found 15 candidate moment(s) in 6 game(s); target 5 clip(s).
+[20:25:41] • Halo — HCS @ 0s (twitch top clip)
+[20:26:50]   ✅ made 2026-12-20_01_Halo.mp4 — How did this even happen?! 😱
+[20:26:50] • EA FC — lonewoke @ 0s (twitch top clip)
+[20:27:17]   ✅ made 2026-12-20_02_EA-FC.mp4 — EA FC players will NOT believe this 😳
+[20:27:17] • Forza — AR12Gaming @ 0s (twitch top clip)
+[20:27:41]   🚫 skipped: not enough gameplay on screen (motion 0.61) - menu/facecam/talking
+[20:27:41] • Madden — 2ShiftyIRL @ 0s (twitch top clip)
+[20:28:32]   ✅ made 2026-12-20_03_Madden.mp4 — Nobody expected this in Madden 😂
+[20:28:32] • NBA 2K — savvreallyrich @ 0s (twitch top clip)
+[20:29:09]   ✅ made 2026-12-20_04_NBA-2K.mp4 — The craziest NBA 2K clip today 🔥
+[20:29:09] • Call of Duty — DiazBiffle @ 0s (twitch top clip)
+[20:29:33]   🚫 skipped: not enough gameplay on screen (motion 1.12) - menu/facecam/talking
+[20:29:33] • Halo — Halo @ 0s (twitch top clip)
+[20:30:37]   ✅ made 2026-12-20_05_Halo.mp4 — This Halo moment is insane 🤯
+[20:30:37] Made 5 new clip(s). 22 waiting to post.
